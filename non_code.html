@@ -6,6 +6,7 @@
     <title>ali hakan ünal | non code</title>
     <link rel="stylesheet" href="css/non_code.css">
     <link rel="stylesheet" href="css/navigation.css">
+    <script src="script/hobbies.js" defer></script>
 </head>
 <body>
     <nav class="site-navigation" aria-label="Main navigation">
@@ -27,7 +28,10 @@
         <section id="hobby-gallery" aria-label="Hobby gallery">
             <figure class="hobby-card hobby-guitar">
                 <img src="assets/guitar.png" alt="Guitar">
-                <figcaption>
+                <button class="hobby-toggle" type="button" aria-expanded="false" aria-controls="hobby-guitar-description" hidden>
+                    <span class="visually-hidden">Show Musician description</span>
+                </button>
+                <figcaption id="hobby-guitar-description">
                     <strong>Musician</strong>
                     <span>I have been playing and recording all kinds of music (jazz, classical, metal, and folk) for 9 years.</span>
                 </figcaption>
@@ -35,7 +39,10 @@
 
             <figure class="hobby-card hobby-hollow">
                 <img src="assets/hollow_knight.webp" alt="Hollow Knight">
-                <figcaption>
+                <button class="hobby-toggle" type="button" aria-expanded="false" aria-controls="hobby-hollow-description" hidden>
+                    <span class="visually-hidden">Show Game lover description</span>
+                </button>
+                <figcaption id="hobby-hollow-description">
                     <strong>Game lover</strong>
                     <span>I love playing games from time to time. There are a lot of hidden gems out there.</span> 
                 </figcaption>
@@ -43,7 +50,10 @@
 
             <figure class="hobby-card hobby-thing">
                 <img src="assets/thing.jpg" alt="Hobby item">
-                <figcaption>
+                <button class="hobby-toggle" type="button" aria-expanded="false" aria-controls="hobby-thing-description" hidden>
+                    <span class="visually-hidden">Show Movies description</span>
+                </button>
+                <figcaption id="hobby-thing-description">
                     <strong>Movies</strong>
                     <span>I would consider myself a cinephile, I have logged over 400 films on Letterboxd.</span>
                 </figcaption>
@@ -51,7 +61,10 @@
 
             <figure class="hobby-card hobby-spider">
                 <img src="assets/spider_man.webp" alt="Spider-Man">
-                <figcaption>
+                <button class="hobby-toggle" type="button" aria-expanded="false" aria-controls="hobby-spider-description" hidden>
+                    <span class="visually-hidden">Show Comics description</span>
+                </button>
+                <figcaption id="hobby-spider-description">
                     <strong>Comics</strong>
                     <span>I have been reading comics since I was a child. It is one hobby I will never let go of.</span>
                 </figcaption>
@@ -59,15 +72,21 @@
             
             <figure class="hobby-card hobby-myth">
                 <img src="assets/theseus.jpg" alt="Myth">
-                <figcaption>
+                <button class="hobby-toggle" type="button" aria-expanded="false" aria-controls="hobby-myth-description" hidden>
+                    <span class="visually-hidden">Show Mythology description</span>
+                </button>
+                <figcaption id="hobby-myth-description">
                     <strong>Mythology</strong>
                     <span>I have been fascinated by ancient mythology and iconography, and my interest has only grown stronger over the years.</span>
                 </figcaption>
             </figure>
 
             <figure class="hobby-card hobby-book">
-                <img src="assets/grapes.jpg" alt="Myth">
-                <figcaption>
+                <img src="assets/grapes.jpg" alt="The Grapes of Wrath book cover">
+                <button class="hobby-toggle" type="button" aria-expanded="false" aria-controls="hobby-book-description" hidden>
+                    <span class="visually-hidden">Show Books description</span>
+                </button>
+                <figcaption id="hobby-book-description">
                     <strong>Books</strong>
                     <span>I love books and try to read as much as I can. Reading has been a habit of mine since childhood, and it continues to shape the way I think.</span>
                 </figcaption>

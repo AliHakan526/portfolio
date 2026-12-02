@@ -1,0 +1,11 @@
+Model Information:
+* title:	Robot dog Unitree Go1
+* source:	https://sketchfab.com/3d-models/robot-dog-unitree-go1-926627f69b194b6da4fbf8a31df49303
+* author:	C. Yamahata (https://sketchfab.com/cyamahat)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Robot dog Unitree Go1" (https://sketchfab.com/3d-models/robot-dog-unitree-go1-926627f69b194b6da4fbf8a31df49303) by C. Yamahata (https://sketchfab.com/cyamahat) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

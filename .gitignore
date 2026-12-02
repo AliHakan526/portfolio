@@ -1,0 +1,2 @@
+# Keep original model downloads locally; serve the extracted assets.
+/3D_models/*.zip
